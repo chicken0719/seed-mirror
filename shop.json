@@ -1,0 +1,8 @@
+{
+  "seeds": [
+    { "name": "西瓜", "count": 2 },
+    { "name": "南瓜", "count": 1 }
+    { "name": "豌豆", "count": 1 }
+  ],
+  "updated_at": "2026-01-16T18:00:00"
+}
